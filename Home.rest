@@ -1,0 +1,5 @@
+*******************
+python-gpsdshm wiki
+*******************
+
+This Wiki will provide additional information about the *python-gpsdshm* project.
